@@ -1,0 +1,15 @@
+{
+  "total_epochs_completed": 50,
+  "classifier_epochs": 10,
+  "fine_tune_epochs": 40,
+  "best_global_epoch": 10,
+  "best_validation_macro_f1": 0.9838722918461528,
+  "total_epoch_time_seconds": 6211.843393356001,
+  "train_images": 9513,
+  "validation_images": 2043,
+  "test_images": 2043,
+  "best_model_path": "models/best_model.pth",
+  "data_policy": "one-canonical-tree+content-sha256-dedup+stratified-source-group-70-15-15-v1",
+  "peak_gpu_allocated_gib_max_over_epochs": 0.38,
+  "peak_gpu_reserved_gib_max_over_epochs": 0.496
+}

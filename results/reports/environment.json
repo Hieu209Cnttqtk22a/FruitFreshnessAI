@@ -1,0 +1,14 @@
+{
+  "collected_at_utc": "2026-12-03T04:24:02.367804+00:00",
+  "python": "3.13.16",
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.1+cu130",
+  "sklearn": "1.6.1",
+  "GPU": "Tesla T4",
+  "cuda": "13.0",
+  "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+  "logical_cpus": 2,
+  "system_ram_total_gib_observed": 12.671,
+  "gpu_vram_total_gib_observed": 14.563,
+  "disk_total_gib_observed": 112.637
+}

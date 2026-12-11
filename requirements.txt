@@ -1,0 +1,10 @@
+# Pinned for Python 3.14 on Windows (CPU-only inference, no torch/torchvision).
+# Training used scikit-learn 1.6.1; runtime uses 1.7.2 for Python 3.14 compatibility.
+gradio==6.32.0
+onnxruntime==1.32.0
+numpy==2.5.4
+Pillow==13.0.0
+scikit-learn==1.7.2
+joblib==1.6.0
+pandas==3.1.1
+pytest

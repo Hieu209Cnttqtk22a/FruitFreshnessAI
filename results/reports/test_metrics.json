@@ -1,0 +1,11 @@
+{
+  "n_test": 2043,
+  "accuracy": 0.9853157121879589,
+  "precision_macro": 0.9847963133857288,
+  "recall_macro": 0.9850297281940907,
+  "f1_macro": 0.9847644815798233,
+  "best_global_epoch": 10,
+  "best_stage": "head",
+  "best_validation_macro_f1": 0.9838722918461528,
+  "mean_inference_seconds_per_image": 0.00830608014292708
+}

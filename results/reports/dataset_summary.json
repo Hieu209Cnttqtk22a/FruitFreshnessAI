@@ -1,0 +1,34 @@
+{
+  "n_images": 13599,
+  "n_classes": 6,
+  "counts": {
+    "test": {
+      "fresh_apple": 315,
+      "fresh_banana": 297,
+      "fresh_orange": 279,
+      "rotten_apple": 441,
+      "rotten_banana": 414,
+      "rotten_orange": 297
+    },
+    "train": {
+      "fresh_apple": 1458,
+      "fresh_banana": 1377,
+      "fresh_orange": 1296,
+      "rotten_apple": 2061,
+      "rotten_banana": 1926,
+      "rotten_orange": 1395
+    },
+    "val": {
+      "fresh_apple": 315,
+      "fresh_banana": 288,
+      "fresh_orange": 279,
+      "rotten_apple": 441,
+      "rotten_banana": 414,
+      "rotten_orange": 306
+    }
+  },
+  "n_inferred_source_groups": 1511,
+  "archive_canonical_image_files": 13599,
+  "group_disjoint_validation_and_test": true,
+  "note": "Source-disjoint by inferred filename grouping. Not independent physical-fruit or field-camera validation."
+}

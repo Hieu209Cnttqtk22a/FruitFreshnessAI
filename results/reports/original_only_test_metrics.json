@@ -1,0 +1,7 @@
+{
+  "n_original_test_images": 227,
+  "n_source_image_groups": 227,
+  "accuracy": 0.9911894273127754,
+  "f1_macro": 0.9906475857201086,
+  "scope": "One filename-inferred non-offline-augmented image per group; not external field images."
+}

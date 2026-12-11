@@ -1,0 +1,24 @@
+{
+  "data_policy": "one-canonical-tree+content-sha256-dedup+stratified-source-group-70-15-15-v1",
+  "zip_sha256": "5ccfb8624b7a279f22d3508f2ff1e2148c902c1fd755001e1a4b9b52a011abfb",
+  "canonical_tree": "/content/fruit_data_group_disjoint/dataset",
+  "canonical_archive_files": 13599,
+  "retained_file_count": 13599,
+  "exact_sha_duplicates_removed": 0,
+  "inferred_base_image_groups": 1511,
+  "split_file_counts": {
+    "train": 9513,
+    "val": 2043,
+    "test": 2043
+  },
+  "split_group_counts": {
+    "train": 1057,
+    "val": 227,
+    "test": 227
+  },
+  "zero_shared_base_ids_across_splits": true,
+  "zero_shared_sha256_across_splits": true,
+  "official_kaggle_test_partition_preserved": false,
+  "evaluation_includes_offline_augmented_variants": true,
+  "caution": "Filename-inferred groups are not verified physical fruit specimens; test images include offline variants."
+}

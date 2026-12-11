@@ -1,0 +1,8 @@
+{
+  "last_completed_epoch": 50,
+  "total_epochs": 50,
+  "stage": "finetune",
+  "best_val_macro_f1": 0.9838722918461528,
+  "best_model_global_epoch": 10,
+  "updated_at_utc": "2026-12-03T06:08:53.528350+00:00"
+}

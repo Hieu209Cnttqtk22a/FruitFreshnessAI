@@ -1,0 +1,7 @@
+class,test,train,val
+fresh_apple,315,1458,315
+fresh_banana,297,1377,288
+fresh_orange,279,1296,279
+rotten_apple,441,2061,441
+rotten_banana,414,1926,414
+rotten_orange,297,1395,306

@@ -1,0 +1,69 @@
+# ===========================================================================
+# FruitFreshnessAI - Python / Gradio project
+# ===========================================================================
+
+# --- Python / virtual environment -----------------------------------------
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+pip-wheel-metadata/
+
+# --- Test / lint / type-check caches --------------------------------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.ipynb_checkpoints/
+
+# --- Local/generated data and runtime caches ------------------------------
+# Personal test history: recreated by the app, not project source.
+data/prediction_history.csv
+*.log
+*.tmp
+*.bak
+.gradio/
+gradio_cached_examples/
+flagged/
+
+# --- Large local archives and raw Drive bundles ---------------------------
+# Release/backup ZIPs at the project root and raw training downloads are not
+# source code; the distilled evidence already lives in models/ + results/.
+/*.zip
+/drive-download-*/
+.qoder/
+
+# --- Editor / OS files -----------------------------------------------------
+.vscode/
+.idea/
+.fleet/
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+*.swp
+*~
+
+# --- Secrets ---------------------------------------------------------------
+.env
+.env.*
+
+# ===========================================================================
+# Intentionally KEPT in Git:
+#   models/            ONNX + joblib + model_config.json (runtime inference)
+#   results/           charts, reports and prediction examples (evidence)
+#   docs/screenshots/  real screenshots used by the documentation
+#
+# Training checkpoints are not used by the running app. Uncomment these two
+# lines if you prefer a lean repository and store the checkpoints elsewhere:
+# models/best_model.pth
+# models/last_checkpoint.pth
+# ===========================================================================

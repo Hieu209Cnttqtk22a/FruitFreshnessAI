@@ -1,0 +1,44 @@
+{
+  "model": "mobilenet_v2",
+  "classes": [
+    "fresh_apple",
+    "fresh_banana",
+    "fresh_orange",
+    "rotten_apple",
+    "rotten_banana",
+    "rotten_orange"
+  ],
+  "seed": 42,
+  "head_epochs": 10,
+  "fine_tune_epochs": 40,
+  "total_epochs": 50,
+  "batch_size": 32,
+  "img_size": 224,
+  "resize_size": 232,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "optimizer": "AdamW",
+  "head_lr": 0.001,
+  "finetune_backbone_lr": 1e-05,
+  "finetune_classifier_lr": 2e-05,
+  "weight_decay": 0.0001,
+  "criterion": "weighted_cross_entropy",
+  "selection_metric": "val_macro_f1",
+  "early_stopping": false,
+  "baseline_train_limit": 8000,
+  "data_policy": "one-canonical-tree+content-sha256-dedup+stratified-source-group-70-15-15-v1",
+  "data_zip_sha256": "5ccfb8624b7a279f22d3508f2ff1e2148c902c1fd755001e1a4b9b52a011abfb",
+  "expected_canonical_image_files": 13599,
+  "group_train_fraction": 0.7,
+  "group_val_fraction": 0.15,
+  "group_test_fraction": 0.15,
+  "evaluation_includes_offline_augmented_variants": true
+}
